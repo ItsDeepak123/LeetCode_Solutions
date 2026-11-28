@@ -12,6 +12,7 @@ Problem solving
 | [3331-find-subtree-sizes-after-changes](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3934-smallest-unique-subarray](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3934-smallest-unique-subarray) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -26,6 +27,7 @@ Problem solving
 |  |
 | ------- |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## String
 |  |
 | ------- |
@@ -89,4 +91,12 @@ Problem solving
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3360-stone-removal-game) |
+## Greedy
+|  |
+| ------- |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 <!---LeetCode Topics End-->
