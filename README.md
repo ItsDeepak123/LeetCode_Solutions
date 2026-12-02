@@ -7,6 +7,7 @@ Problem solving
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0001-two-sum) |
+| [1202-smallest-string-with-swaps](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -19,6 +20,7 @@ Problem solving
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0001-two-sum) |
+| [1202-smallest-string-with-swaps](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3934-smallest-unique-subarray](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3934-smallest-unique-subarray) |
@@ -30,11 +32,13 @@ Problem solving
 ## Sorting
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## String
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Tree
@@ -44,6 +48,7 @@ Problem solving
 ## Depth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Math
 |  |
@@ -108,9 +113,14 @@ Problem solving
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2076-process-restricted-friend-requests](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/2076-process-restricted-friend-requests) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
