@@ -28,6 +28,7 @@ Problem solving
 ## Dynamic Programming
 |  |
 | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Sorting
@@ -40,6 +41,7 @@ Problem solving
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -110,6 +112,7 @@ Problem solving
 ## Greedy
 |  |
 | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Heap (Priority Queue)
