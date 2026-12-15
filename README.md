@@ -46,6 +46,7 @@ Problem solving
 ## String
 |  |
 | ------- |
+| [0006-zigzag-conversion](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0006-zigzag-conversion) |
 | [1202-smallest-string-with-swaps](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
