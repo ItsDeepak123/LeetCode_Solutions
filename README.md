@@ -25,6 +25,7 @@ Problem solving
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0001-two-sum) |
+| [0012-integer-to-roman](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0012-integer-to-roman) |
 | [1202-smallest-string-with-swaps](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [2295-replace-elements-in-an-array](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -52,6 +53,7 @@ Problem solving
 | [0006-zigzag-conversion](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0008-string-to-integer-atoi) |
 | [0010-regular-expression-matching](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0010-regular-expression-matching) |
+| [0012-integer-to-roman](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0012-integer-to-roman) |
 | [1202-smallest-string-with-swaps](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -75,6 +77,7 @@ Problem solving
 | ------- |
 | [0007-reverse-integer](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0009-palindrome-number) |
+| [0012-integer-to-roman](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0012-integer-to-roman) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
