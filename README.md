@@ -13,6 +13,7 @@ Problem solving
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -179,6 +180,7 @@ Problem solving
 ## Stack
 |  |
 | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Eulerian Circuit
 |  |
@@ -200,4 +202,8 @@ Problem solving
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0010-regular-expression-matching) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
