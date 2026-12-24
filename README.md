@@ -93,6 +93,7 @@ Problem solving
 | [0009-palindrome-number](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0013-roman-to-integer) |
+| [0319-bulb-switcher](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0319-bulb-switcher) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -219,4 +220,8 @@ Problem solving
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
