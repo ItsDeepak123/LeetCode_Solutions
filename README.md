@@ -82,6 +82,7 @@ Problem solving
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/2097-valid-arrangement-of-pairs) |
@@ -94,6 +95,7 @@ Problem solving
 | [0012-integer-to-roman](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0013-roman-to-integer) |
 | [0319-bulb-switcher](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -172,6 +174,7 @@ Problem solving
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Topological Sort
@@ -224,4 +227,8 @@ Problem solving
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
