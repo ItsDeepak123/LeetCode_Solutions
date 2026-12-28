@@ -25,6 +25,7 @@ Problem solving
 | [3934-smallest-unique-subarray](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -118,6 +119,7 @@ Problem solving
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1352-product-of-the-last-k-numbers) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Sliding Window
 |  |
 | ------- |
