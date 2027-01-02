@@ -139,6 +139,7 @@ Problem solving
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0278-first-bad-version) |
 | [3934-smallest-unique-subarray](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/3934-smallest-unique-subarray) |
 ## Rolling Hash
 |  |
@@ -245,4 +246,8 @@ Problem solving
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0672-bulb-switcher-ii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
