@@ -35,6 +35,7 @@ Problem solving
 | [0013-roman-to-integer](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0013-roman-to-integer) |
 | [1202-smallest-string-with-swaps](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1357-apply-discount-every-n-orders) |
+| [1796-second-largest-digit-in-a-string](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -71,6 +72,7 @@ Problem solving
 | [0012-integer-to-roman](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/0013-roman-to-integer) |
 | [1202-smallest-string-with-swaps](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1796-second-largest-digit-in-a-string](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ItsDeepak123/LeetCode_Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
